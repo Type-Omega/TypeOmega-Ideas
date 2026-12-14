@@ -1,4 +1,4 @@
-# Type Omega progression tree. Draft: it will change a lot as the pack scales.
+# Type Omega progression tree. Draft: direction, not commitment (current scope: Steam -> HV).
 # Each node: id, label, col (0-5), row, deps (ids, may point to an earlier age).
 # Column 2 is the spine (machines and circuits of each age).
 ages:
@@ -46,7 +46,7 @@ ages:
       - {id: ebf, label: Electric Blast Furnace, col: 1, row: 2, deps: [hulls]}
       - {id: alu, label: Aluminium (Bayer + Hall-Héroult), col: 1, row: 3, deps: [ebf, chlor]}
       - {id: eminer, label: Entangled Miner, col: 0, row: 2, deps: [lvm]}
-      - {id: ecirc, label: Electronic Circuits, col: 2, row: 3, deps: [lvm]}
+      - {id: ecirc, label: MV Circuits (Good Electronic), col: 2, row: 3, deps: [lvm]}
   - id: mv
     title: MV AGE
     tag: "0.4–0.5 · Medium Voltage"
@@ -63,7 +63,7 @@ ages:
       - {id: solvay, label: Solvay Loop, col: 4, row: 2, deps: [haber]}
       - {id: regen, label: Catalyst Regeneration, col: 5, row: 2, deps: [ostwald, contact]}
       - {id: green, label: Greenhouse Crops, col: 0, row: 2, deps: [mvm]}
-      - {id: icirc, label: Integrated Circuits, col: 2, row: 3, deps: [gems]}
+      - {id: icirc, label: HV Circuits (Advanced Integrated), col: 2, row: 3, deps: [gems]}
   - id: hv
     title: HV AGE
     tag: "0.6–0.8 · Power Grid, Moon, Fusion"
@@ -84,70 +84,166 @@ ages:
       - {id: moon, label: The Moon, col: 1, row: 2, deps: [rocket]}
       - {id: bees, label: Bees, col: 5, row: 2, deps: [hvm, green]}
       - {id: tokamak, label: HV Tokamak, col: 1, row: 3, deps: [moon, kroll]}
-      - {id: mcirc, label: Microprocessors, col: 2, row: 4, deps: [phenolic]}
-  - id: t1
-    title: TYPE I · EV–LUV
-    tag: "A planet's worth of power"
-    color: "#5a6570"
-    goals: [Split the atom, Open the Nether from Mars, Mine every planet with a Void Miner, Build mega chemical plants]
+      - {id: mcirc, label: EV Circuits (Microprocessor), col: 2, row: 4, deps: [phenolic]}
+  - id: ev
+    title: EV AGE
+    tag: "Direction · Extreme Voltage"
+    color: "#7b68ee"
+    goals: [Automate P2P tunnels and autocrafting, Build the Large Chemical Reactor, Split the atom for nuclear power, Land on Mars]
     nodes:
       - {id: evm, label: EV Machines, col: 2, row: 0, deps: [mcirc, tokamak]}
-      - {id: fission, label: Fission, col: 4, row: 1, deps: [evm]}
-      - {id: nitro, label: Nitrobenzene & Gas Turbines, col: 3, row: 1, deps: [evm]}
-      - {id: mars, label: Mars (Nether opens), col: 1, row: 1, deps: [evm, moon]}
-      - {id: venus, label: Venus & Mercury, col: 1, row: 2, deps: [mars]}
-      - {id: voidm, label: Electric Void Miner, col: 0, row: 2, deps: [mars]}
       - {id: wireless, label: Full Wireless Energy, col: 0, row: 1, deps: [evm, flux]}
-      - {id: implants, label: Implants, col: 5, row: 1, deps: [evm]}
-      - {id: ptfe, label: Fluorine & PTFE, col: 3, row: 2, deps: [nitro]}
-      - {id: end, label: The End, col: 4, row: 2, deps: [fission]}
-      - {id: ownplanets, label: Type Omega Planets, col: 1, row: 3, deps: [venus]}
-      - {id: megachem, label: Mega Chemical Plants, col: 3, row: 3, deps: [ptfe]}
-      - {id: astral, label: Astralium Catalyst, col: 4, row: 3, deps: [megachem]}
-      - {id: ncirc, label: Nano & Quantum Circuits, col: 2, row: 4, deps: [evm]}
-  - id: t2
-    title: TYPE II · ZPM–UHV
-    tag: "A star's worth of power"
-    color: "#e07a7a"
-    goals: [Wrap a star in a Dyson Sphere, Lift matter from stars, Make a black hole from light]
+      - {id: ae2p2p, label: AE2 P2P & Autocrafting, col: 0, row: 2, deps: [evm, amatrix]}
+      - {id: mars, label: Mars, col: 1, row: 1, deps: [evm, moon]}
+      - {id: voidm, label: Electric Void Miner, col: 1, row: 2, deps: [mars]}
+      - {id: lcr, label: Large Chemical Reactor, col: 3, row: 1, deps: [evm, zn]}
+      - {id: ptfe, label: Fluorine & PTFE, col: 3, row: 2, deps: [lcr]}
+      - {id: fission, label: Fission & Nitrobenzene, col: 4, row: 1, deps: [evm]}
+      - {id: cleanroom, label: Cleanroom Upgrades, col: 5, row: 1, deps: [evm]}
+      - {id: qproc, label: IV Quantum Processors, col: 2, row: 3, deps: [evm, ptfe, cleanroom]}
+  - id: iv
+    title: IV AGE
+    tag: "Direction · Insane Voltage"
+    color: "#3b82f6"
+    goals: [Smelt Tungstensteel in hot blast coils, Refine the Platinum Group Metals, "Reach Venus, Mercury and the End", Prepare superconductors for fusion]
     nodes:
-      - {id: zpmm, label: ZPM–UHV Machines, col: 2, row: 0, deps: [ncirc]}
+      - {id: ivm, label: IV Machines, col: 2, row: 0, deps: [qproc]}
+      - {id: end, label: The End, col: 0, row: 1, deps: [ivm, fission]}
+      - {id: venus, label: Venus & Mercury, col: 1, row: 1, deps: [ivm, mars]}
+      - {id: ownplanets, label: Type Omega Planets, col: 1, row: 2, deps: [venus]}
+      - {id: tsteel, label: Tungstensteel, col: 3, row: 1, deps: [ivm]}
+      - {id: pgmline, label: Platinum Group Line, col: 4, row: 1, deps: [ivm, lcr]}
+      - {id: megachem, label: Mega Chemical Plants, col: 3, row: 2, deps: [tsteel, ptfe]}
+      - {id: fusionprep, label: Fusion Prep & Indium, col: 4, row: 2, deps: [pgmline]}
+      - {id: cproc, label: LuV Crystal Processors, col: 2, row: 3, deps: [ivm, fusionprep]}
+  - id: luv
+    title: LuV AGE
+    tag: "Direction · Ludicrous Voltage"
+    color: "#d946ef"
+    goals: [Separate Rhodium and Palladium, Forge HSS-S high-speed alloys, Build the Fusion Reactor Mk I, Scale AE2 with Quantum Networks]
+    nodes:
+      - {id: luvm, label: LuV Machines, col: 2, row: 0, deps: [cproc]}
+      - {id: ae2qnet, label: AE2 Quantum Network, col: 0, row: 1, deps: [luvm, ae2p2p]}
+      - {id: fusion1, label: Fusion Reactor Mk I, col: 1, row: 1, deps: [luvm, fusionprep]}
+      - {id: hsss, label: HSS-S & Osmium, col: 3, row: 1, deps: [luvm, tsteel]}
+      - {id: rhpd, label: Rhodium & Palladium, col: 4, row: 1, deps: [luvm, pgmline]}
+      - {id: implants, label: Cybernetic Implants, col: 5, row: 1, deps: [luvm]}
+      - {id: astral, label: Astralium Catalyst, col: 3, row: 2, deps: [hsss, megachem]}
+      - {id: wproc, label: ZPM Wetware Processors, col: 2, row: 3, deps: [luvm, fusion1, rhpd]}
+  - id: zpm
+    title: ZPM AGE
+    tag: "Direction · Zero Point Module"
+    color: "#ef4444"
+    goals: [Process Naquadah through the chemical line, Ignite the Fusion Reactor Mk II, Wrap a star in a Dyson Sphere, Run Mega Refineries at scale]
+    nodes:
+      - {id: zpmm, label: ZPM Machines, col: 2, row: 0, deps: [wproc]}
       - {id: dyson, label: Dyson Sphere, col: 1, row: 1, deps: [zpmm]}
-      - {id: refinery, label: Mega Refineries, col: 3, row: 1, deps: [zpmm, megachem]}
-      - {id: lifter, label: Star Lifter, col: 1, row: 2, deps: [dyson]}
-      - {id: kugel, label: Kugelblitz, col: 4, row: 2, deps: [zpmm]}
-      - {id: hadron, label: Hadronite, col: 3, row: 3, deps: [lifter, kugel]}
-      - {id: wcirc, label: Wetware & Bioware Circuits, col: 2, row: 3, deps: [zpmm]}
-  - id: t3
-    title: TYPE III · UEV–UXV
-    tag: "A galaxy's worth of power"
-    color: "#5aa9e6"
-    goals: [Harvest whole stars, Separate isotopes by the hundred, Forge neutron star alloys]
+      - {id: fusion2, label: Fusion Reactor Mk II, col: 1, row: 2, deps: [zpmm, fusion1]}
+      - {id: naqline, label: Naquadah Line, col: 3, row: 1, deps: [zpmm, astral]}
+      - {id: refinery, label: Mega Refineries, col: 4, row: 1, deps: [zpmm, megachem]}
+      - {id: draconic, label: Awakened Alloy Coils, col: 3, row: 2, deps: [naqline]}
+      - {id: sterile, label: Sterile Bio-Labs, col: 4, row: 2, deps: [naqline]}
+      - {id: bproc, label: UV Bioware Processors, col: 2, row: 3, deps: [zpmm, fusion2, sterile]}
+  - id: uv
+    title: UV AGE
+    tag: "Direction · Ultimate Voltage"
+    color: "#06b6d4"
+    goals: [Enrich Naquadria and Neutronium, Build the Fusion Reactor Mk III, Lift matter directly from stars, Make a black hole from light]
     nodes:
-      - {id: uevm, label: UEV–UXV Machines, col: 2, row: 0, deps: [wcirc]}
-      - {id: harvester, label: Stellar Harvester, col: 1, row: 1, deps: [uevm, lifter]}
-      - {id: isotopes, label: Isotope Separation, col: 3, row: 1, deps: [uevm, hadron]}
-      - {id: neutron, label: Neutron Star Alloys, col: 3, row: 2, deps: [isotopes]}
-      - {id: hoop, label: Stellar Hoop, col: 1, row: 2, deps: [harvester]}
-      - {id: suprashell, label: Suprashell, col: 0, row: 2, deps: [harvester]}
-  - id: t4
-    title: TYPE IV · OPV–MAX
-    tag: "The end of voltage"
-    color: "#3ccf7a"
-    goals: [Build a brain the size of a solar system, Feed on a quasar, Reach MAX]
+      - {id: uvm, label: UV Machines, col: 2, row: 0, deps: [bproc]}
+      - {id: ae2sing, label: AE2 Singularity Grid, col: 0, row: 1, deps: [uvm, ae2qnet]}
+      - {id: lifter, label: Star Lifter, col: 1, row: 1, deps: [uvm, dyson]}
+      - {id: fusion3, label: Fusion Reactor Mk III, col: 1, row: 2, deps: [uvm, fusion2]}
+      - {id: naquadria, label: Naquadria Chemistry, col: 3, row: 1, deps: [uvm, naqline]}
+      - {id: kugel, label: Kugelblitz, col: 4, row: 1, deps: [uvm]}
+      - {id: tritanium, label: Tritanium & Duranium, col: 3, row: 2, deps: [naquadria]}
+      - {id: oproc, label: UHV Optical Circuits, col: 2, row: 3, deps: [uvm, fusion3, tritanium]}
+  - id: uhv
+    title: UHV AGE
+    tag: "Direction · Ultra High Voltage"
+    color: "#6366f1"
+    goals: [Forge Neutronium at stellar temperatures, Harvest whole stars for plasma, Separate isotopes by the hundred, Synthesize Hadronite from star matter]
     nodes:
-      - {id: maxm, label: OpV–MAX Machines, col: 2, row: 0, deps: [uevm, neutron]}
-      - {id: matrioshka, label: Matrioshka Brain, col: 1, row: 1, deps: [maxm]}
-      - {id: qso, label: Quasar (QSO), col: 3, row: 1, deps: [maxm]}
-      - {id: condensate, label: Omega Condensate, col: 3, row: 2, deps: [qso, matrioshka]}
+      - {id: uhvm, label: UHV Machines, col: 2, row: 0, deps: [oproc]}
+      - {id: harvester, label: Stellar Harvester, col: 1, row: 1, deps: [uhvm, lifter]}
+      - {id: qforge, label: Quantum Vacuum Forge, col: 1, row: 2, deps: [harvester]}
+      - {id: isotopes, label: Isotope Separation, col: 3, row: 1, deps: [uhvm, tritanium]}
+      - {id: neutronium, label: Neutronium Forging, col: 3, row: 2, deps: [isotopes]}
+      - {id: hadron, label: Hadronite, col: 4, row: 2, deps: [harvester, kugel]}
+      - {id: cosproc, label: UEV Cosmic Circuits, col: 2, row: 3, deps: [uhvm, neutronium, hadron]}
+  - id: uev
+    title: UEV AGE
+    tag: "Direction · Ultra Excessive Voltage"
+    color: "#22c55e"
+    goals: [Forge Neutron Star Alloys, Construct the Stellar Hoop, Enclose stars in a Suprashell, Build a sub-Planck AE2 Matrix]
+    nodes:
+      - {id: uevm, label: UEV Machines, col: 2, row: 0, deps: [cosproc]}
+      - {id: ae2planck, label: Sub-Planck AE2 Matrix, col: 0, row: 1, deps: [uevm, ae2sing]}
+      - {id: hoop, label: Stellar Hoop, col: 1, row: 1, deps: [uevm, harvester]}
+      - {id: suprashell, label: Suprashell, col: 0, row: 2, deps: [hoop]}
+      - {id: neutron, label: Neutron Star Alloys, col: 3, row: 1, deps: [uevm, neutronium]}
+      - {id: exochem, label: Exotic Matter Chemistry, col: 4, row: 1, deps: [uevm, hadron]}
+      - {id: tproc, label: UIV Temporal Circuits, col: 2, row: 3, deps: [uevm, neutron, exochem]}
+  - id: uiv
+    title: UIV AGE
+    tag: "Direction · Ultra Immense Voltage"
+    color: "#eab308"
+    goals: [Confine Quark-Gluon Plasma, Build Void-Scale Mega-Forges, Transmute transcendent metals, Power grids with micro-singularities]
+    nodes:
+      - {id: uivm, label: UIV Machines, col: 2, row: 0, deps: [tproc]}
+      - {id: voidforge, label: Void-Scale Mega-Forge, col: 1, row: 1, deps: [uivm, suprashell]}
+      - {id: microsing, label: Micro-Singularity Core, col: 1, row: 2, deps: [voidforge]}
+      - {id: qgp, label: Quark-Gluon Plasma, col: 3, row: 1, deps: [uivm, exochem]}
+      - {id: transmetal, label: Transcendent Metals, col: 3, row: 2, deps: [qgp, neutron]}
+      - {id: chronochem, label: Chronal Catalysis, col: 4, row: 2, deps: [qgp]}
+      - {id: exoproc, label: UXV Exotic Circuits, col: 2, row: 3, deps: [uivm, transmetal, microsing]}
+  - id: uxv
+    title: UXV AGE
+    tag: "Direction · Ultra Extreme Voltage"
+    color: "#f97316"
+    goals: [Harvest antimatter and tachyon flux, Forge Infinity-grade alloys, Link galaxies via logistics relays, Stabilize spacetime-folded processors]
+    nodes:
+      - {id: uxvm, label: UXV Machines, col: 2, row: 0, deps: [exoproc]}
+      - {id: galgrid, label: Galactic Logistics Grid, col: 0, row: 1, deps: [uxvm, ae2planck]}
+      - {id: tachyon, label: Tachyon & Antimatter, col: 1, row: 1, deps: [uxvm, microsing]}
+      - {id: dysonnet, label: Interstellar Power Net, col: 1, row: 2, deps: [tachyon]}
+      - {id: infinity, label: Infinity Alloys, col: 3, row: 1, deps: [uxvm, transmetal]}
+      - {id: spacetime, label: Spacetime Folding, col: 3, row: 2, deps: [infinity, chronochem]}
+      - {id: singproc, label: OpV Singularity Circuits, col: 2, row: 3, deps: [uxvm, spacetime, dysonnet]}
+  - id: opv
+    title: OpV AGE
+    tag: "Direction · Overpowered Voltage"
+    color: "#ec4899"
+    goals: [Build a brain the size of a solar system, Feed on an active Quasar, Weave cosmic-string matter, Compute the Omega Circuit]
+    nodes:
+      - {id: opvm, label: OpV Machines, col: 2, row: 0, deps: [singproc]}
+      - {id: omnilog, label: Omnipresent Storage, col: 0, row: 1, deps: [opvm, galgrid]}
+      - {id: matrioshka, label: Matrioshka Brain, col: 1, row: 1, deps: [opvm, dysonnet]}
+      - {id: degen, label: Degenerate Condensates, col: 1, row: 2, deps: [matrioshka]}
+      - {id: qso, label: Quasar (QSO), col: 3, row: 1, deps: [opvm]}
+      - {id: cosmicstr, label: Cosmic-String Matter, col: 3, row: 2, deps: [qso, spacetime]}
+      - {id: omegaproc, label: MAX Omega Circuits, col: 2, row: 3, deps: [opvm, cosmicstr, degen]}
+  - id: max
+    title: MAX AGE
+    tag: "Direction · Maximum Voltage"
+    color: "#10b981"
+    goals: [Condense Omega Condensate, Build Reality-Scale Assemblers, Cap the voltage ladder, Seed the first Thought Cycles]
+    nodes:
+      - {id: maxm, label: MAX Machines, col: 2, row: 0, deps: [omegaproc]}
+      - {id: maxae2, label: Conceptual AE2 Core, col: 0, row: 1, deps: [maxm, omnilog]}
+      - {id: rassembler, label: Reality-Scale Assemblers, col: 1, row: 1, deps: [maxm, omnilog]}
+      - {id: maxcore, label: Final Voltage Core, col: 1, row: 2, deps: [rassembler]}
+      - {id: condensate, label: Omega Condensate, col: 3, row: 1, deps: [maxm, qso, cosmicstr]}
+      - {id: negentropy, label: Negentropy Synthesis, col: 3, row: 2, deps: [condensate]}
+      - {id: thoughtseed, label: Thought-Cycle Seed, col: 2, row: 3, deps: [maxm, maxcore, negentropy]}
   - id: eras
     title: ERAS BEYOND MAX
     tag: "Each era has its own rule and its own resource"
     color: "#d94fd9"
     goals: ["Ψ: compute items from patterns", "Stellar: move your system across the galaxy", "Dimensional: run machines in pocket worlds", "Causal: get the output first, pay later", "Final: spend the last negentropy"]
     nodes:
-      - {id: psi, label: "Ψ Era (thought cycles)", col: 1, row: 0, deps: [matrioshka]}
-      - {id: stellar, label: Stellar Era (Stellar Engine), col: 2, row: 0, deps: [condensate]}
+      - {id: psi, label: "Ψ Era (thought cycles)", col: 1, row: 0, deps: [thoughtseed, matrioshka]}
+      - {id: stellar, label: Stellar Era (Stellar Engine), col: 2, row: 0, deps: [condensate, thoughtseed]}
       - {id: dim, label: Dimensional Era (Ringworld), col: 2, row: 1, deps: [stellar]}
       - {id: causal, label: Causal Era (Birch World), col: 2, row: 2, deps: [dim, psi]}
       - {id: final, label: Final Era (Hyperquasar), col: 2, row: 3, deps: [causal]}
