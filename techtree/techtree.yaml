@@ -46,7 +46,7 @@ ages:
       - {id: ebf, label: Electric Blast Furnace, col: 1, row: 2, deps: [hulls]}
       - {id: alu, label: Aluminium (Bayer + Hall-Héroult), col: 1, row: 3, deps: [ebf, chlor]}
       - {id: eminer, label: Entangled Miner, col: 0, row: 2, deps: [lvm]}
-      - {id: ecirc, label: Electronic Circuits, col: 2, row: 3, deps: [lvm]}
+      - {id: ecirc, label: MV Circuits (Good Electronic), col: 2, row: 3, deps: [lvm]}
   - id: mv
     title: MV AGE
     tag: "0.4–0.5 · Medium Voltage"
@@ -63,7 +63,7 @@ ages:
       - {id: solvay, label: Solvay Loop, col: 4, row: 2, deps: [haber]}
       - {id: regen, label: Catalyst Regeneration, col: 5, row: 2, deps: [ostwald, contact]}
       - {id: green, label: Greenhouse Crops, col: 0, row: 2, deps: [mvm]}
-      - {id: icirc, label: Integrated Circuits, col: 2, row: 3, deps: [gems]}
+      - {id: icirc, label: HV Circuits (Advanced Integrated), col: 2, row: 3, deps: [gems]}
   - id: hv
     title: HV AGE
     tag: "0.6–0.8 · Power Grid, Moon, Fusion"
@@ -84,17 +84,17 @@ ages:
       - {id: moon, label: The Moon, col: 1, row: 2, deps: [rocket]}
       - {id: bees, label: Bees, col: 5, row: 2, deps: [hvm, green]}
       - {id: tokamak, label: HV Tokamak, col: 1, row: 3, deps: [moon, kroll]}
-      - {id: mcirc, label: Microprocessors, col: 2, row: 4, deps: [phenolic]}
+      - {id: mcirc, label: EV Circuits (Microprocessor), col: 2, row: 4, deps: [phenolic]}
   - id: ev
     title: EV AGE
     tag: "Direction · Extreme Voltage"
     color: "#7b68ee"
-    goals: [Automate P2P tunnels and autocrafting, Build the Large Chemical Reactor, Split the atom for nuclear power, Land on Mars to open the Nether]
+    goals: [Automate P2P tunnels and autocrafting, Build the Large Chemical Reactor, Split the atom for nuclear power, Land on Mars]
     nodes:
       - {id: evm, label: EV Machines, col: 2, row: 0, deps: [mcirc, tokamak]}
       - {id: wireless, label: Full Wireless Energy, col: 0, row: 1, deps: [evm, flux]}
       - {id: ae2p2p, label: AE2 P2P & Autocrafting, col: 0, row: 2, deps: [evm, amatrix]}
-      - {id: mars, label: Mars (Nether opens), col: 1, row: 1, deps: [evm, moon]}
+      - {id: mars, label: Mars, col: 1, row: 1, deps: [evm, moon]}
       - {id: voidm, label: Electric Void Miner, col: 1, row: 2, deps: [mars]}
       - {id: lcr, label: Large Chemical Reactor, col: 3, row: 1, deps: [evm, zn]}
       - {id: ptfe, label: Fluorine & PTFE, col: 3, row: 2, deps: [lcr]}
@@ -105,7 +105,7 @@ ages:
     title: IV AGE
     tag: "Direction · Insane Voltage"
     color: "#3b82f6"
-    goals: [Smelt Tungstensteel in hot blast coils, Refine the Platinum Group Metals, Reach Venus, Mercury, and The End, Prepare superconductors for fusion]
+    goals: [Smelt Tungstensteel in hot blast coils, Refine the Platinum Group Metals, "Reach Venus, Mercury and the End", Prepare superconductors for fusion]
     nodes:
       - {id: ivm, label: IV Machines, col: 2, row: 0, deps: [qproc]}
       - {id: end, label: The End, col: 0, row: 1, deps: [ivm, fission]}

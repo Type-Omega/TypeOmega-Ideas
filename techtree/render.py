@@ -126,13 +126,21 @@ def main():
             out.append(f'<text x="{px}" y="{by+100+i*28}" font-size="16" fill="{c}">· {escape(g.upper())}</text>')
 
     boxes = [(x, ny) for x, ny, _, _, _ in pos.values()]
+    age_index = {a["id"]: i for i, a in enumerate(data["ages"])}
+    age_short = {a["id"]: a["title"].split(" ·")[0].replace(" AGE", "") for a in data["ages"]}
+    far_tags = defaultdict(list)
     gutter_use = defaultdict(int)
 
     for nid, (x, ny, _, dst_age, n) in pos.items():
         tx, ty = x + NW / 2, ny - 4
         y_merge = ny - 13
         for d in n.get("deps", []):
-            px_, py_, src_c, src_age, _ = pos[d]
+            px_, py_, src_c, src_age, src_n = pos[d]
+            # A dependency more than one age back becomes a small "from" tag on the box instead of a long line
+            # that would cross every age in between.
+            if age_index[dst_age] - age_index[src_age] > 1:
+                far_tags[nid].append((src_c, f"from {src_n['label']} ({age_short[src_age]})"))
+                continue
             sx, sy = px_ + NW / 2, py_ + NH
             y_trunk = sy + 12
             cross = src_age != dst_age
@@ -176,6 +184,12 @@ def main():
         for i, ln in enumerate(lines):
             ty = ny + NH / 2 + 5 + (i - (len(lines) - 1) / 2) * 15
             out.append(f'<text x="{x+NW/2}" y="{ty}" font-size="13.5" text-anchor="middle" fill="#111">{escape(ln)}</text>')
+
+    for nid, tags in far_tags.items():
+        x, ny, _, _, _ = pos[nid]
+        for i, (c, text) in enumerate(tags):
+            out.append(f'<text x="{x+NW/2}" y="{ny+NH+11+i*11}" font-size="9.5" font-style="italic" '
+                       f'text-anchor="middle" fill="{c}">{escape(text)}</text>')
 
     out.append("</svg>")
     (HERE / "techtree.svg").write_text("\n".join(out))
