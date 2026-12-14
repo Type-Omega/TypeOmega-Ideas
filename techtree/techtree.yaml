@@ -1,0 +1,154 @@
+# Type Omega progression tree. Draft: it will change a lot as the pack scales.
+# Each node: id, label, col (0-5), row, deps (ids, may point to an earlier age).
+# Column 2 is the spine (machines and circuits of each age).
+ages:
+  - id: primitive
+    title: PRIMITIVE AGE
+    tag: "0.0 · First Fire"
+    color: "#7cc35a"
+    goals: [Light the first fire, Build the Coke Oven, Make glass and wrought iron, Smelt your first bronze]
+    nodes:
+      - {id: start, label: Game Start, col: 2, row: 0}
+      - {id: tools, label: Primitive Tools, col: 0, row: 1, deps: [start]}
+      - {id: coke, label: Coke Oven, col: 2, row: 1, deps: [start]}
+      - {id: firebrick, label: Firebricks, col: 3, row: 1, deps: [start]}
+      - {id: wiron, label: Wrought Iron & Glass, col: 0, row: 2, deps: [tools]}
+      - {id: retort, label: Wood Retort, col: 3, row: 2, deps: [firebrick, coke]}
+      - {id: lime, label: Lime & Flux, col: 4, row: 2, deps: [firebrick]}
+      - {id: bronze, label: Bronze, col: 2, row: 2, deps: [coke]}
+  - id: steam
+    title: STEAM AGE
+    tag: "0.1 · Steam and Steel"
+    color: "#d9822b"
+    goals: [Harness steam, Make fluxed steel, Distil wood into chemicals, Claim your personal dimension]
+    nodes:
+      - {id: steamm, label: Steam Machines, col: 2, row: 0, deps: [bronze]}
+      - {id: pdim, label: Personal Dimension, col: 0, row: 1, deps: [steamm]}
+      - {id: gtnasteam, label: Large Steam Machines, col: 1, row: 1, deps: [steamm]}
+      - {id: fsteel, label: Fluxed Steel, col: 3, row: 1, deps: [steamm, lime]}
+      - {id: woodchem, label: "Wood Chemistry (acetic, methanol)", col: 4, row: 1, deps: [retort]}
+      - {id: manuf, label: Steam Manufacturer, col: 1, row: 2, deps: [gtnasteam]}
+      - {id: handcirc, label: First Circuit by Hand, col: 2, row: 2, deps: [steamm]}
+  - id: lv
+    title: LV AGE
+    tag: "0.2–0.3 · Electricity and the Blast Furnace"
+    color: "#9aa3a8"
+    goals: [Start producing electricity, Split brine into chlorine and caustic soda, Make acids the old way, Build the Electric Blast Furnace]
+    nodes:
+      - {id: lvm, label: LV Machines, col: 2, row: 0, deps: [handcirc, fsteel]}
+      - {id: hulls, label: Family Hulls, col: 1, row: 1, deps: [lvm]}
+      - {id: chlor, label: Chlor-alkali, col: 3, row: 1, deps: [lvm]}
+      - {id: rfurnace, label: Reaction Furnace, col: 4, row: 1, deps: [lvm]}
+      - {id: ae2basic, label: AE2 Basics, col: 0, row: 1, deps: [lvm]}
+      - {id: leadch, label: "Lead Chamber H₂SO₄", col: 4, row: 2, deps: [rfurnace]}
+      - {id: arc, label: "Arc Nitric Acid", col: 5, row: 2, deps: [lvm]}
+      - {id: raney, label: Raney Nickel, col: 3, row: 2, deps: [chlor]}
+      - {id: ebf, label: Electric Blast Furnace, col: 1, row: 2, deps: [hulls]}
+      - {id: alu, label: Aluminium (Bayer + Hall-Héroult), col: 1, row: 3, deps: [ebf, chlor]}
+      - {id: eminer, label: Entangled Miner, col: 0, row: 2, deps: [lvm]}
+      - {id: ecirc, label: Electronic Circuits, col: 2, row: 3, deps: [lvm]}
+  - id: mv
+    title: MV AGE
+    tag: "0.4–0.5 · Medium Voltage"
+    color: "#e58a2a"
+    goals: [Find your first catalysts, Engrave silicon into chips, Store everything in AE2, Close your first chemical loop]
+    nodes:
+      - {id: mvm, label: MV Machines, col: 2, row: 0, deps: [ecirc, alu]}
+      - {id: ae2store, label: AE2 Storage & Automation, col: 0, row: 1, deps: [mvm, ae2basic]}
+      - {id: gems, label: Gems & Laser Engraving, col: 1, row: 1, deps: [mvm]}
+      - {id: contact, label: "Contact Process (V₂O₅)", col: 3, row: 1, deps: [mvm, leadch]}
+      - {id: haber, label: Haber-Bosch (promoted iron), col: 4, row: 1, deps: [mvm, raney]}
+      - {id: ostwald, label: Ostwald (Pt gauze), col: 5, row: 1, deps: [haber, arc]}
+      - {id: kanthal, label: Stainless & Kanthal, col: 1, row: 2, deps: [gems]}
+      - {id: solvay, label: Solvay Loop, col: 4, row: 2, deps: [haber]}
+      - {id: regen, label: Catalyst Regeneration, col: 5, row: 2, deps: [ostwald, contact]}
+      - {id: green, label: Greenhouse Crops, col: 0, row: 2, deps: [mvm]}
+      - {id: icirc, label: Integrated Circuits, col: 2, row: 3, deps: [gems]}
+  - id: hv
+    title: HV AGE
+    tag: "0.6–0.8 · Power Grid, Moon, Fusion"
+    color: "#e7c93a"
+    goals: [Turn methane into circuit resin, Send power without wires, Reach the Moon, Light a star on Earth]
+    nodes:
+      - {id: hvm, label: HV Machines, col: 2, row: 0, deps: [icirc, kanthal]}
+      - {id: syngas, label: "Syngas (Ni)", col: 3, row: 1, deps: [hvm, regen]}
+      - {id: methanol, label: "Methanol (Cu/ZnO)", col: 3, row: 2, deps: [syngas]}
+      - {id: formal, label: "Formaldehyde (Ag)", col: 3, row: 3, deps: [methanol]}
+      - {id: phenolic, label: Phenolic Resin Boards, col: 2, row: 3, deps: [formal]}
+      - {id: kroll, label: Kroll Titanium, col: 4, row: 1, deps: [hvm]}
+      - {id: zn, label: Ziegler-Natta Polyethylene, col: 4, row: 2, deps: [kroll]}
+      - {id: tbp, label: Rare Earths by TBP, col: 5, row: 1, deps: [hvm]}
+      - {id: flux, label: Flux Matrix Wireless, col: 0, row: 1, deps: [hvm]}
+      - {id: amatrix, label: Assembler Matrix, col: 0, row: 2, deps: [hvm, ae2store]}
+      - {id: rocket, label: Rocket Assembler, col: 1, row: 1, deps: [hvm]}
+      - {id: moon, label: The Moon, col: 1, row: 2, deps: [rocket]}
+      - {id: bees, label: Bees, col: 5, row: 2, deps: [hvm, green]}
+      - {id: tokamak, label: HV Tokamak, col: 1, row: 3, deps: [moon, kroll]}
+      - {id: mcirc, label: Microprocessors, col: 2, row: 4, deps: [phenolic]}
+  - id: t1
+    title: TYPE I · EV–LUV
+    tag: "A planet's worth of power"
+    color: "#5a6570"
+    goals: [Split the atom, Open the Nether from Mars, Mine every planet with a Void Miner, Build mega chemical plants]
+    nodes:
+      - {id: evm, label: EV Machines, col: 2, row: 0, deps: [mcirc, tokamak]}
+      - {id: fission, label: Fission, col: 4, row: 1, deps: [evm]}
+      - {id: nitro, label: Nitrobenzene & Gas Turbines, col: 3, row: 1, deps: [evm]}
+      - {id: mars, label: Mars (Nether opens), col: 1, row: 1, deps: [evm, moon]}
+      - {id: venus, label: Venus & Mercury, col: 1, row: 2, deps: [mars]}
+      - {id: voidm, label: Electric Void Miner, col: 0, row: 2, deps: [mars]}
+      - {id: wireless, label: Full Wireless Energy, col: 0, row: 1, deps: [evm, flux]}
+      - {id: implants, label: Implants, col: 5, row: 1, deps: [evm]}
+      - {id: ptfe, label: Fluorine & PTFE, col: 3, row: 2, deps: [nitro]}
+      - {id: end, label: The End, col: 4, row: 2, deps: [fission]}
+      - {id: ownplanets, label: Type Omega Planets, col: 1, row: 3, deps: [venus]}
+      - {id: megachem, label: Mega Chemical Plants, col: 3, row: 3, deps: [ptfe]}
+      - {id: astral, label: Astralium Catalyst, col: 4, row: 3, deps: [megachem]}
+      - {id: ncirc, label: Nano & Quantum Circuits, col: 2, row: 4, deps: [evm]}
+  - id: t2
+    title: TYPE II · ZPM–UHV
+    tag: "A star's worth of power"
+    color: "#e07a7a"
+    goals: [Wrap a star in a Dyson Sphere, Lift matter from stars, Make a black hole from light]
+    nodes:
+      - {id: zpmm, label: ZPM–UHV Machines, col: 2, row: 0, deps: [ncirc]}
+      - {id: dyson, label: Dyson Sphere, col: 1, row: 1, deps: [zpmm]}
+      - {id: refinery, label: Mega Refineries, col: 3, row: 1, deps: [zpmm, megachem]}
+      - {id: lifter, label: Star Lifter, col: 1, row: 2, deps: [dyson]}
+      - {id: kugel, label: Kugelblitz, col: 4, row: 2, deps: [zpmm]}
+      - {id: hadron, label: Hadronite, col: 3, row: 3, deps: [lifter, kugel]}
+      - {id: wcirc, label: Wetware & Bioware Circuits, col: 2, row: 3, deps: [zpmm]}
+  - id: t3
+    title: TYPE III · UEV–UXV
+    tag: "A galaxy's worth of power"
+    color: "#5aa9e6"
+    goals: [Harvest whole stars, Separate isotopes by the hundred, Forge neutron star alloys]
+    nodes:
+      - {id: uevm, label: UEV–UXV Machines, col: 2, row: 0, deps: [wcirc]}
+      - {id: harvester, label: Stellar Harvester, col: 1, row: 1, deps: [uevm, lifter]}
+      - {id: isotopes, label: Isotope Separation, col: 3, row: 1, deps: [uevm, hadron]}
+      - {id: neutron, label: Neutron Star Alloys, col: 3, row: 2, deps: [isotopes]}
+      - {id: hoop, label: Stellar Hoop, col: 1, row: 2, deps: [harvester]}
+      - {id: suprashell, label: Suprashell, col: 0, row: 2, deps: [harvester]}
+  - id: t4
+    title: TYPE IV · OPV–MAX
+    tag: "The end of voltage"
+    color: "#3ccf7a"
+    goals: [Build a brain the size of a solar system, Feed on a quasar, Reach MAX]
+    nodes:
+      - {id: maxm, label: OpV–MAX Machines, col: 2, row: 0, deps: [uevm, neutron]}
+      - {id: matrioshka, label: Matrioshka Brain, col: 1, row: 1, deps: [maxm]}
+      - {id: qso, label: Quasar (QSO), col: 3, row: 1, deps: [maxm]}
+      - {id: condensate, label: Omega Condensate, col: 3, row: 2, deps: [qso, matrioshka]}
+  - id: eras
+    title: ERAS BEYOND MAX
+    tag: "Each era has its own rule and its own resource"
+    color: "#d94fd9"
+    goals: ["Ψ: compute items from patterns", "Stellar: move your system across the galaxy", "Dimensional: run machines in pocket worlds", "Causal: get the output first, pay later", "Final: spend the last negentropy"]
+    nodes:
+      - {id: psi, label: "Ψ Era (thought cycles)", col: 1, row: 0, deps: [matrioshka]}
+      - {id: stellar, label: Stellar Era (Stellar Engine), col: 2, row: 0, deps: [condensate]}
+      - {id: dim, label: Dimensional Era (Ringworld), col: 2, row: 1, deps: [stellar]}
+      - {id: causal, label: Causal Era (Birch World), col: 2, row: 2, deps: [dim, psi]}
+      - {id: final, label: Final Era (Hyperquasar), col: 2, row: 3, deps: [causal]}
+      - {id: omega, label: Type Ω, col: 2, row: 4, deps: [final]}

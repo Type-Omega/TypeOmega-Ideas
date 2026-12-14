@@ -1,0 +1,495 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="3414" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="70" y="100" font-size="30" fill="#1b2a8a" font-weight="bold">THE</text>
+<text x="64" y="175" font-size="84" font-weight="900" fill="#0d1c24">TYPE OMEGA</text>
+<text x="70" y="220" font-size="28" fill="#1b2a8a" font-weight="bold">PROGRESSION TREE</text>
+<text x="70" y="246" font-size="15" fill="#777">Draft · ideas, not decisions · it will change as the pack scales</text>
+<rect x="10" y="260" width="1180" height="238" fill="none" stroke="#7cc35a" stroke-width="3"/>
+<text x="1220" y="298" font-size="34" font-weight="bold" fill="#7cc35a">PRIMITIVE AGE</text>
+<text x="1220" y="324" font-size="17" font-weight="bold" fill="#7cc35a">0.0 · FIRST FIRE</text>
+<text x="1220" y="360" font-size="16" fill="#7cc35a">·LIGHT THE FIRST FIRE</text>
+<text x="1220" y="388" font-size="16" fill="#7cc35a">·BUILD THE COKE OVEN</text>
+<text x="1220" y="416" font-size="16" fill="#7cc35a">·MAKE GLASS AND WROUGHT IRON</text>
+<text x="1220" y="444" font-size="16" fill="#7cc35a">·SMELT YOUR FIRST BRONZE</text>
+<rect x="10" y="512" width="1180" height="238" fill="none" stroke="#d9822b" stroke-width="3"/>
+<text x="1220" y="550" font-size="34" font-weight="bold" fill="#d9822b">STEAM AGE</text>
+<text x="1220" y="576" font-size="17" font-weight="bold" fill="#d9822b">0.1 · STEAM AND STEEL</text>
+<text x="1220" y="612" font-size="16" fill="#d9822b">·HARNESS STEAM</text>
+<text x="1220" y="640" font-size="16" fill="#d9822b">·MAKE FLUXED STEEL</text>
+<text x="1220" y="668" font-size="16" fill="#d9822b">·DISTIL WOOD INTO CHEMICALS</text>
+<text x="1220" y="696" font-size="16" fill="#d9822b">·CLAIM YOUR PERSONAL DIMENSION</text>
+<rect x="10" y="764" width="1180" height="304" fill="none" stroke="#9aa3a8" stroke-width="3"/>
+<text x="1220" y="802" font-size="34" font-weight="bold" fill="#9aa3a8">LV AGE</text>
+<text x="1220" y="828" font-size="17" font-weight="bold" fill="#9aa3a8">0.2–0.3 · ELECTRICITY AND THE BLAST FURNACE</text>
+<text x="1220" y="864" font-size="16" fill="#9aa3a8">·START PRODUCING ELECTRICITY</text>
+<text x="1220" y="892" font-size="16" fill="#9aa3a8">·SPLIT BRINE INTO CHLORINE AND CAUSTIC SODA</text>
+<text x="1220" y="920" font-size="16" fill="#9aa3a8">·MAKE ACIDS THE OLD WAY</text>
+<text x="1220" y="948" font-size="16" fill="#9aa3a8">·BUILD THE ELECTRIC BLAST FURNACE</text>
+<rect x="10" y="1082" width="1180" height="304" fill="none" stroke="#e58a2a" stroke-width="3"/>
+<text x="1220" y="1120" font-size="34" font-weight="bold" fill="#e58a2a">MV AGE</text>
+<text x="1220" y="1146" font-size="17" font-weight="bold" fill="#e58a2a">0.4–0.5 · MEDIUM VOLTAGE</text>
+<text x="1220" y="1182" font-size="16" fill="#e58a2a">·FIND YOUR FIRST CATALYSTS</text>
+<text x="1220" y="1210" font-size="16" fill="#e58a2a">·ENGRAVE SILICON INTO CHIPS</text>
+<text x="1220" y="1238" font-size="16" fill="#e58a2a">·STORE EVERYTHING IN AE2</text>
+<text x="1220" y="1266" font-size="16" fill="#e58a2a">·CLOSE YOUR FIRST CHEMICAL LOOP</text>
+<rect x="10" y="1400" width="1180" height="370" fill="none" stroke="#e7c93a" stroke-width="3"/>
+<text x="1220" y="1438" font-size="34" font-weight="bold" fill="#e7c93a">HV AGE</text>
+<text x="1220" y="1464" font-size="17" font-weight="bold" fill="#e7c93a">0.6–0.8 · POWER GRID, MOON, FUSION</text>
+<text x="1220" y="1500" font-size="16" fill="#e7c93a">·TURN METHANE INTO CIRCUIT RESIN</text>
+<text x="1220" y="1528" font-size="16" fill="#e7c93a">·SEND POWER WITHOUT WIRES</text>
+<text x="1220" y="1556" font-size="16" fill="#e7c93a">·REACH THE MOON</text>
+<text x="1220" y="1584" font-size="16" fill="#e7c93a">·LIGHT A STAR ON EARTH</text>
+<rect x="10" y="1784" width="1180" height="370" fill="none" stroke="#5a6570" stroke-width="3"/>
+<text x="1220" y="1822" font-size="34" font-weight="bold" fill="#5a6570">TYPE I · EV–LUV</text>
+<text x="1220" y="1848" font-size="17" font-weight="bold" fill="#5a6570">A PLANET'S WORTH OF POWER</text>
+<text x="1220" y="1884" font-size="16" fill="#5a6570">·SPLIT THE ATOM</text>
+<text x="1220" y="1912" font-size="16" fill="#5a6570">·OPEN THE NETHER FROM MARS</text>
+<text x="1220" y="1940" font-size="16" fill="#5a6570">·MINE EVERY PLANET WITH A VOID MINER</text>
+<text x="1220" y="1968" font-size="16" fill="#5a6570">·BUILD MEGA CHEMICAL PLANTS</text>
+<rect x="10" y="2168" width="1180" height="304" fill="none" stroke="#e07a7a" stroke-width="3"/>
+<text x="1220" y="2206" font-size="34" font-weight="bold" fill="#e07a7a">TYPE II · ZPM–UHV</text>
+<text x="1220" y="2232" font-size="17" font-weight="bold" fill="#e07a7a">A STAR'S WORTH OF POWER</text>
+<text x="1220" y="2268" font-size="16" fill="#e07a7a">·WRAP A STAR IN A DYSON SPHERE</text>
+<text x="1220" y="2296" font-size="16" fill="#e07a7a">·LIFT MATTER FROM STARS</text>
+<text x="1220" y="2324" font-size="16" fill="#e07a7a">·MAKE A BLACK HOLE FROM LIGHT</text>
+<rect x="10" y="2486" width="1180" height="238" fill="none" stroke="#5aa9e6" stroke-width="3"/>
+<text x="1220" y="2524" font-size="34" font-weight="bold" fill="#5aa9e6">TYPE III · UEV–UXV</text>
+<text x="1220" y="2550" font-size="17" font-weight="bold" fill="#5aa9e6">A GALAXY'S WORTH OF POWER</text>
+<text x="1220" y="2586" font-size="16" fill="#5aa9e6">·HARVEST WHOLE STARS</text>
+<text x="1220" y="2614" font-size="16" fill="#5aa9e6">·SEPARATE ISOTOPES BY THE HUNDRED</text>
+<text x="1220" y="2642" font-size="16" fill="#5aa9e6">·FORGE NEUTRON STAR ALLOYS</text>
+<rect x="10" y="2738" width="1180" height="238" fill="none" stroke="#3ccf7a" stroke-width="3"/>
+<text x="1220" y="2776" font-size="34" font-weight="bold" fill="#3ccf7a">TYPE IV · OPV–MAX</text>
+<text x="1220" y="2802" font-size="17" font-weight="bold" fill="#3ccf7a">THE END OF VOLTAGE</text>
+<text x="1220" y="2838" font-size="16" fill="#3ccf7a">·BUILD A BRAIN THE SIZE OF A SOLAR SYSTEM</text>
+<text x="1220" y="2866" font-size="16" fill="#3ccf7a">·FEED ON A QUASAR</text>
+<text x="1220" y="2894" font-size="16" fill="#3ccf7a">·REACH MAX</text>
+<rect x="10" y="2990" width="1180" height="370" fill="none" stroke="#d94fd9" stroke-width="3"/>
+<text x="1220" y="3028" font-size="34" font-weight="bold" fill="#d94fd9">ERAS BEYOND MAX</text>
+<text x="1220" y="3054" font-size="17" font-weight="bold" fill="#d94fd9">EACH ERA HAS ITS OWN RULE AND ITS OWN RESOURCE</text>
+<text x="1220" y="3090" font-size="16" fill="#d94fd9">·Ψ: COMPUTE ITEMS FROM PATTERNS</text>
+<text x="1220" y="3118" font-size="16" fill="#d94fd9">·STELLAR: MOVE YOUR SYSTEM ACROSS THE GALAXY</text>
+<text x="1220" y="3146" font-size="16" fill="#d94fd9">·DIMENSIONAL: RUN MACHINES IN POCKET WORLDS</text>
+<text x="1220" y="3174" font-size="16" fill="#d94fd9">·CAUSAL: GET THE OUTPUT FIRST, PAY LATER</text>
+<text x="1220" y="3202" font-size="16" fill="#d94fd9">·FINAL: SPEND THE LAST NEGENTROPY</text>
+<path d="M515.0,330 V341 H135.0 V352" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,346 L135.0,352 L139.0,346" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,330 V341 H515.0 V352" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,346 L515.0,352 L519.0,346" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,330 V341 H705.0 V352" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,346 L705.0,352 L709.0,346" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M135.0,396 V407 H135.0 V418" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,412 L135.0,418 L139.0,412" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,396 V407 H705.0 V418" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,412 L705.0,418 L709.0,412" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,396 V407 H705.0 V418" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,412 L705.0,418 L709.0,412" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,396 V407 H895.0 V418" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,412 L895.0,418 L899.0,412" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,396 V407 H515.0 V418" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,412 L515.0,418 L519.0,412" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,462 V527 H515.0 V538" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,532 L515.0,538 L519.0,532" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,582 V593 H135.0 V604" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,598 L135.0,604 L139.0,598" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,582 V593 H325.0 V604" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,598 L325.0,604 L329.0,598" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,582 V593 H705.0 V604" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,598 L705.0,604 L709.0,598" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,462 V593 H705.0 V604" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,598 L705.0,604 L709.0,598" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,462 V593 H895.0 V604" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,598 L895.0,604 L899.0,598" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,648 V659 H325.0 V670" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,664 L325.0,670 L329.0,664" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,582 V659 H515.0 V670" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,664 L515.0,670 L519.0,664" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,714 V779 H515.0 V790" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,784 L515.0,790 L519.0,784" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,648 V779 H515.0 V790" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,784 L515.0,790 L519.0,784" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V845 H325.0 V856" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,850 L325.0,856 L329.0,850" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V845 H705.0 V856" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,850 L705.0,856 L709.0,850" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V845 H895.0 V856" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,850 L895.0,856 L899.0,850" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V845 H135.0 V856" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,850 L135.0,856 L139.0,850" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,900 V911 H895.0 V922" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,916 L895.0,922 L899.0,916" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V911 H1085.0 V922" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,916 L1085.0,922 L1089.0,916" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,900 V911 H705.0 V922" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,916 L705.0,922 L709.0,916" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,900 V911 H325.0 V922" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,916 L325.0,922 L329.0,916" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,966 V977 H325.0 V988" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,982 L325.0,988 L329.0,982" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,900 V977 H325.0 V988" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,982 L325.0,988 L329.0,982" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V911 H135.0 V922" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,916 L135.0,922 L139.0,916" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,834 V977 H515.0 V988" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,982 L515.0,988 L519.0,982" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1032 V1097 H515.0 V1108" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1102 L515.0,1108 L519.0,1102" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1032 V1097 H515.0 V1108" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1102 L515.0,1108 L519.0,1102" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1152 V1163 H135.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1168 L135.0,1174 L139.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M135.0,900 V1163 H135.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1168 L135.0,1174 L139.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1152 V1163 H325.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1168 L325.0,1174 L329.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1152 V1163 H705.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1168 L705.0,1174 L709.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,966 V1163 H705.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1168 L705.0,1174 L709.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1152 V1163 H895.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1168 L895.0,1174 L899.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,966 V1163 H895.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1168 L895.0,1174 L899.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,1218 V1163 H1085.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1168 L1085.0,1174 L1089.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1085.0,966 V1163 H1085.0 V1174" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1168 L1085.0,1174 L1089.0,1168" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1218 V1229 H325.0 V1240" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1234 L325.0,1240 L329.0,1234" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,1218 V1229 H895.0 V1240" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1234 L895.0,1240 L899.0,1234" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1085.0,1218 V1229 H1085.0 V1240" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1234 L1085.0,1240 L1089.0,1234" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1218 V1229 H1085.0 V1240" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1234 L1085.0,1240 L1089.0,1234" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1152 V1229 H135.0 V1240" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1234 L135.0,1240 L139.0,1234" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1218 V1295 H515.0 V1306" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1300 L515.0,1306 L519.0,1300" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1350 V1415 H515.0 V1426" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1420 L515.0,1426 L519.0,1420" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1284 V1415 H515.0 V1426" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1420 L515.0,1426 L519.0,1420" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1481 H705.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1486 L705.0,1492 L709.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1085.0,1284 V1481 H705.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1486 L705.0,1492 L709.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1536 V1547 H705.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1552 L705.0,1558 L709.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1602 V1613 H705.0 V1624" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1618 L705.0,1624 L709.0,1618" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1668 V1613 H515.0 V1624" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1618 L515.0,1624 L519.0,1618" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1481 H895.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1486 L895.0,1492 L899.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,1536 V1547 H895.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1552 L895.0,1558 L899.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1481 H1085.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1486 L1085.0,1492 L1089.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1481 H135.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1486 L135.0,1492 L139.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1547 H135.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1552 L135.0,1558 L139.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M135.0,1218 V1547 H135.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1552 L135.0,1558 L139.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1481 H325.0 V1492" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1486 L325.0,1492 L329.0,1486" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1536 V1547 H325.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1552 L325.0,1558 L329.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1470 V1547 H1085.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1552 L1085.0,1558 L1089.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M135.0,1284 V1547 H1085.0 V1558" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1552 L1085.0,1558 L1089.0,1552" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1602 V1613 H325.0 V1624" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1618 L325.0,1624 L329.0,1618" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,1536 V1613 H325.0 V1624" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1618 L325.0,1624 L329.0,1618" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1668 V1679 H515.0 V1690" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1684 L515.0,1690 L519.0,1684" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1734 V1799 H515.0 V1810" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1804 L515.0,1810 L519.0,1804" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1668 V1799 H515.0 V1810" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,1804 L515.0,1810 L519.0,1804" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V1865 H895.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1870 L895.0,1876 L899.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V1865 H705.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1870 L705.0,1876 L709.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V1865 H325.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1870 L325.0,1876 L329.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1602 V1865 H325.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1870 L325.0,1876 L329.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1920 V1931 H325.0 V1942" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,1936 L325.0,1942 L329.0,1936" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1920 V1931 H135.0 V1942" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1936 L135.0,1942 L139.0,1936" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V1865 H135.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1870 L135.0,1876 L139.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M135.0,1536 V1865 H135.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,1870 L135.0,1876 L139.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V1865 H1085.0 V1876" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M1081.0,1870 L1085.0,1876 L1089.0,1870" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1920 V1931 H705.0 V1942" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,1936 L705.0,1942 L709.0,1936" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,1920 V1931 H895.0 V1942" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,1936 L895.0,1942 L899.0,1936" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,1986 V1997 H325.0 V2008" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2002 L325.0,2008 L329.0,2002" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,1986 V1997 H705.0 V2008" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2002 L705.0,2008 L709.0,2002" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2052 V1997 H895.0 V2008" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,2002 L895.0,2008 L899.0,2002" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,1854 V2063 H515.0 V2074" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2068 L515.0,2074 L519.0,2068" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2118 V2183 H515.0 V2194" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2188 L515.0,2194 L519.0,2188" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2238 V2249 H325.0 V2260" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2254 L325.0,2260 L329.0,2254" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2238 V2249 H705.0 V2260" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2254 L705.0,2260 L709.0,2254" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2052 V2249 H705.0 V2260" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2254 L705.0,2260 L709.0,2254" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2304 V2315 H325.0 V2326" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2320 L325.0,2326 L329.0,2320" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2238 V2315 H895.0 V2326" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M891.0,2320 L895.0,2326 L899.0,2320" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2370 V2381 H705.0 V2392" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2386 L705.0,2392 L709.0,2386" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M895.0,2370 V2381 H705.0 V2392" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2386 L705.0,2392 L709.0,2386" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2238 V2381 H515.0 V2392" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2386 L515.0,2392 L519.0,2386" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2436 V2501 H515.0 V2512" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2506 L515.0,2512 L519.0,2506" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2556 V2567 H325.0 V2578" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2572 L325.0,2578 L329.0,2572" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2370 V2567 H325.0 V2578" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2572 L325.0,2578 L329.0,2572" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2556 V2567 H705.0 V2578" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2572 L705.0,2578 L709.0,2572" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2436 V2567 H705.0 V2578" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2572 L705.0,2578 L709.0,2572" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2622 V2633 H705.0 V2644" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2638 L705.0,2644 L709.0,2638" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2622 V2633 H325.0 V2644" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2638 L325.0,2644 L329.0,2638" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2622 V2633 H135.0 V2644" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M131.0,2638 L135.0,2644 L139.0,2638" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2556 V2753 H515.0 V2764" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2758 L515.0,2764 L519.0,2758" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2688 V2753 H515.0 V2764" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,2758 L515.0,2764 L519.0,2758" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2808 V2819 H325.0 V2830" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,2824 L325.0,2830 L329.0,2824" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,2808 V2819 H705.0 V2830" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2824 L705.0,2830 L709.0,2824" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2874 V2885 H705.0 V2896" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2890 L705.0,2896 L709.0,2890" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2874 V2885 H705.0 V2896" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M701.0,2890 L705.0,2896 L709.0,2890" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,2874 V3005 H325.0 V3016" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M321.0,3010 L325.0,3016 L329.0,3010" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M705.0,2940 V3005 H515.0 V3016" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3010 L515.0,3016 L519.0,3010" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,3060 V3071 H515.0 V3082" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3076 L515.0,3082 L519.0,3076" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,3126 V3137 H515.0 V3148" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3142 L515.0,3148 L519.0,3142" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M325.0,3060 V3137 H515.0 V3148" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3142 L515.0,3148 L519.0,3142" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,3192 V3203 H515.0 V3214" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3208 L515.0,3214 L519.0,3208" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M515.0,3258 V3269 H515.0 V3280" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<path d="M511.0,3274 L515.0,3280 L519.0,3274" fill="none" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="431.0" y="286" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="4"/>
+<text x="515.0" y="313.0" font-size="13.5" text-anchor="middle" fill="#111">Game Start</text>
+<rect x="51.0" y="352" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="2.2"/>
+<text x="135.0" y="379.0" font-size="13.5" text-anchor="middle" fill="#111">Primitive Tools</text>
+<rect x="431.0" y="352" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="4"/>
+<text x="515.0" y="379.0" font-size="13.5" text-anchor="middle" fill="#111">Coke Oven</text>
+<rect x="621.0" y="352" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="2.2"/>
+<text x="705.0" y="379.0" font-size="13.5" text-anchor="middle" fill="#111">Firebricks</text>
+<rect x="51.0" y="418" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="2.2"/>
+<text x="135.0" y="445.0" font-size="13.5" text-anchor="middle" fill="#111">Wrought Iron &amp; Glass</text>
+<rect x="621.0" y="418" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="2.2"/>
+<text x="705.0" y="445.0" font-size="13.5" text-anchor="middle" fill="#111">Wood Retort</text>
+<rect x="811.0" y="418" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="2.2"/>
+<text x="895.0" y="445.0" font-size="13.5" text-anchor="middle" fill="#111">Lime &amp; Flux</text>
+<rect x="431.0" y="418" width="168" height="44" rx="6" fill="#fff" stroke="#7cc35a" stroke-width="4"/>
+<text x="515.0" y="445.0" font-size="13.5" text-anchor="middle" fill="#111">Bronze</text>
+<rect x="431.0" y="538" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="4"/>
+<text x="515.0" y="565.0" font-size="13.5" text-anchor="middle" fill="#111">Steam Machines</text>
+<rect x="51.0" y="604" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="2.2"/>
+<text x="135.0" y="631.0" font-size="13.5" text-anchor="middle" fill="#111">Personal Dimension</text>
+<rect x="241.0" y="604" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="2.2"/>
+<text x="325.0" y="631.0" font-size="13.5" text-anchor="middle" fill="#111">Large Steam Machines</text>
+<rect x="621.0" y="604" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="2.2"/>
+<text x="705.0" y="631.0" font-size="13.5" text-anchor="middle" fill="#111">Fluxed Steel</text>
+<rect x="811.0" y="604" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="2.2"/>
+<text x="895.0" y="623.5" font-size="13.5" text-anchor="middle" fill="#111">Wood Chemistry</text>
+<text x="895.0" y="638.5" font-size="13.5" text-anchor="middle" fill="#111">(acetic, methanol)</text>
+<rect x="241.0" y="670" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="2.2"/>
+<text x="325.0" y="697.0" font-size="13.5" text-anchor="middle" fill="#111">Steam Manufacturer</text>
+<rect x="431.0" y="670" width="168" height="44" rx="6" fill="#fff" stroke="#d9822b" stroke-width="4"/>
+<text x="515.0" y="697.0" font-size="13.5" text-anchor="middle" fill="#111">First Circuit by Hand</text>
+<rect x="431.0" y="790" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="4"/>
+<text x="515.0" y="817.0" font-size="13.5" text-anchor="middle" fill="#111">LV Machines</text>
+<rect x="241.0" y="856" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="325.0" y="883.0" font-size="13.5" text-anchor="middle" fill="#111">Family Hulls</text>
+<rect x="621.0" y="856" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="705.0" y="883.0" font-size="13.5" text-anchor="middle" fill="#111">Chlor-alkali</text>
+<rect x="811.0" y="856" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="895.0" y="883.0" font-size="13.5" text-anchor="middle" fill="#111">Reaction Furnace</text>
+<rect x="51.0" y="856" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="135.0" y="883.0" font-size="13.5" text-anchor="middle" fill="#111">AE2 Basics</text>
+<rect x="811.0" y="922" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="895.0" y="949.0" font-size="13.5" text-anchor="middle" fill="#111">Lead Chamber H₂SO₄</text>
+<rect x="1001.0" y="922" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="1085.0" y="949.0" font-size="13.5" text-anchor="middle" fill="#111">Arc Nitric Acid</text>
+<rect x="621.0" y="922" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="705.0" y="949.0" font-size="13.5" text-anchor="middle" fill="#111">Raney Nickel</text>
+<rect x="241.0" y="922" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="325.0" y="949.0" font-size="13.5" text-anchor="middle" fill="#111">Electric Blast Furnace</text>
+<rect x="241.0" y="988" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="325.0" y="1007.5" font-size="13.5" text-anchor="middle" fill="#111">Aluminium (Bayer +</text>
+<text x="325.0" y="1022.5" font-size="13.5" text-anchor="middle" fill="#111">Hall-Héroult)</text>
+<rect x="51.0" y="922" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="2.2"/>
+<text x="135.0" y="949.0" font-size="13.5" text-anchor="middle" fill="#111">Entangled Miner</text>
+<rect x="431.0" y="988" width="168" height="44" rx="6" fill="#fff" stroke="#9aa3a8" stroke-width="4"/>
+<text x="515.0" y="1015.0" font-size="13.5" text-anchor="middle" fill="#111">Electronic Circuits</text>
+<rect x="431.0" y="1108" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="4"/>
+<text x="515.0" y="1135.0" font-size="13.5" text-anchor="middle" fill="#111">MV Machines</text>
+<rect x="51.0" y="1174" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="135.0" y="1193.5" font-size="13.5" text-anchor="middle" fill="#111">AE2 Storage &amp;</text>
+<text x="135.0" y="1208.5" font-size="13.5" text-anchor="middle" fill="#111">Automation</text>
+<rect x="241.0" y="1174" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="325.0" y="1201.0" font-size="13.5" text-anchor="middle" fill="#111">Gems &amp; Laser Engraving</text>
+<rect x="621.0" y="1174" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="705.0" y="1201.0" font-size="13.5" text-anchor="middle" fill="#111">Contact Process (V₂O₅)</text>
+<rect x="811.0" y="1174" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="895.0" y="1193.5" font-size="13.5" text-anchor="middle" fill="#111">Haber-Bosch (promoted</text>
+<text x="895.0" y="1208.5" font-size="13.5" text-anchor="middle" fill="#111">iron)</text>
+<rect x="1001.0" y="1174" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="1085.0" y="1201.0" font-size="13.5" text-anchor="middle" fill="#111">Ostwald (Pt gauze)</text>
+<rect x="241.0" y="1240" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="325.0" y="1267.0" font-size="13.5" text-anchor="middle" fill="#111">Stainless &amp; Kanthal</text>
+<rect x="811.0" y="1240" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="895.0" y="1267.0" font-size="13.5" text-anchor="middle" fill="#111">Solvay Loop</text>
+<rect x="1001.0" y="1240" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="1085.0" y="1267.0" font-size="13.5" text-anchor="middle" fill="#111">Catalyst Regeneration</text>
+<rect x="51.0" y="1240" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="2.2"/>
+<text x="135.0" y="1267.0" font-size="13.5" text-anchor="middle" fill="#111">Greenhouse Crops</text>
+<rect x="431.0" y="1306" width="168" height="44" rx="6" fill="#fff" stroke="#e58a2a" stroke-width="4"/>
+<text x="515.0" y="1333.0" font-size="13.5" text-anchor="middle" fill="#111">Integrated Circuits</text>
+<rect x="431.0" y="1426" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="4"/>
+<text x="515.0" y="1453.0" font-size="13.5" text-anchor="middle" fill="#111">HV Machines</text>
+<rect x="621.0" y="1492" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="705.0" y="1519.0" font-size="13.5" text-anchor="middle" fill="#111">Syngas (Ni)</text>
+<rect x="621.0" y="1558" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="705.0" y="1585.0" font-size="13.5" text-anchor="middle" fill="#111">Methanol (Cu/ZnO)</text>
+<rect x="621.0" y="1624" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="705.0" y="1651.0" font-size="13.5" text-anchor="middle" fill="#111">Formaldehyde (Ag)</text>
+<rect x="431.0" y="1624" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="4"/>
+<text x="515.0" y="1651.0" font-size="13.5" text-anchor="middle" fill="#111">Phenolic Resin Boards</text>
+<rect x="811.0" y="1492" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="895.0" y="1519.0" font-size="13.5" text-anchor="middle" fill="#111">Kroll Titanium</text>
+<rect x="811.0" y="1558" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="895.0" y="1577.5" font-size="13.5" text-anchor="middle" fill="#111">Ziegler-Natta</text>
+<text x="895.0" y="1592.5" font-size="13.5" text-anchor="middle" fill="#111">Polyethylene</text>
+<rect x="1001.0" y="1492" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="1085.0" y="1519.0" font-size="13.5" text-anchor="middle" fill="#111">Rare Earths by TBP</text>
+<rect x="51.0" y="1492" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="135.0" y="1519.0" font-size="13.5" text-anchor="middle" fill="#111">Flux Matrix Wireless</text>
+<rect x="51.0" y="1558" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="135.0" y="1585.0" font-size="13.5" text-anchor="middle" fill="#111">Assembler Matrix</text>
+<rect x="241.0" y="1492" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="325.0" y="1519.0" font-size="13.5" text-anchor="middle" fill="#111">Rocket Assembler</text>
+<rect x="241.0" y="1558" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="325.0" y="1585.0" font-size="13.5" text-anchor="middle" fill="#111">The Moon</text>
+<rect x="1001.0" y="1558" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="1085.0" y="1585.0" font-size="13.5" text-anchor="middle" fill="#111">Bees</text>
+<rect x="241.0" y="1624" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="2.2"/>
+<text x="325.0" y="1651.0" font-size="13.5" text-anchor="middle" fill="#111">HV Tokamak</text>
+<rect x="431.0" y="1690" width="168" height="44" rx="6" fill="#fff" stroke="#e7c93a" stroke-width="4"/>
+<text x="515.0" y="1717.0" font-size="13.5" text-anchor="middle" fill="#111">Microprocessors</text>
+<rect x="431.0" y="1810" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="4"/>
+<text x="515.0" y="1837.0" font-size="13.5" text-anchor="middle" fill="#111">EV Machines</text>
+<rect x="811.0" y="1876" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="895.0" y="1903.0" font-size="13.5" text-anchor="middle" fill="#111">Fission</text>
+<rect x="621.0" y="1876" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="705.0" y="1895.5" font-size="13.5" text-anchor="middle" fill="#111">Nitrobenzene &amp; Gas</text>
+<text x="705.0" y="1910.5" font-size="13.5" text-anchor="middle" fill="#111">Turbines</text>
+<rect x="241.0" y="1876" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="325.0" y="1903.0" font-size="13.5" text-anchor="middle" fill="#111">Mars (Nether opens)</text>
+<rect x="241.0" y="1942" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="325.0" y="1969.0" font-size="13.5" text-anchor="middle" fill="#111">Venus &amp; Mercury</text>
+<rect x="51.0" y="1942" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="135.0" y="1969.0" font-size="13.5" text-anchor="middle" fill="#111">Electric Void Miner</text>
+<rect x="51.0" y="1876" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="135.0" y="1903.0" font-size="13.5" text-anchor="middle" fill="#111">Full Wireless Energy</text>
+<rect x="1001.0" y="1876" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="1085.0" y="1903.0" font-size="13.5" text-anchor="middle" fill="#111">Implants</text>
+<rect x="621.0" y="1942" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="705.0" y="1969.0" font-size="13.5" text-anchor="middle" fill="#111">Fluorine &amp; PTFE</text>
+<rect x="811.0" y="1942" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="895.0" y="1969.0" font-size="13.5" text-anchor="middle" fill="#111">The End</text>
+<rect x="241.0" y="2008" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="325.0" y="2035.0" font-size="13.5" text-anchor="middle" fill="#111">Type Omega Planets</text>
+<rect x="621.0" y="2008" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="705.0" y="2035.0" font-size="13.5" text-anchor="middle" fill="#111">Mega Chemical Plants</text>
+<rect x="811.0" y="2008" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="2.2"/>
+<text x="895.0" y="2035.0" font-size="13.5" text-anchor="middle" fill="#111">Astralium Catalyst</text>
+<rect x="431.0" y="2074" width="168" height="44" rx="6" fill="#fff" stroke="#5a6570" stroke-width="4"/>
+<text x="515.0" y="2093.5" font-size="13.5" text-anchor="middle" fill="#111">Nano &amp; Quantum</text>
+<text x="515.0" y="2108.5" font-size="13.5" text-anchor="middle" fill="#111">Circuits</text>
+<rect x="431.0" y="2194" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="4"/>
+<text x="515.0" y="2221.0" font-size="13.5" text-anchor="middle" fill="#111">ZPM–UHV Machines</text>
+<rect x="241.0" y="2260" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="2.2"/>
+<text x="325.0" y="2287.0" font-size="13.5" text-anchor="middle" fill="#111">Dyson Sphere</text>
+<rect x="621.0" y="2260" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="2.2"/>
+<text x="705.0" y="2287.0" font-size="13.5" text-anchor="middle" fill="#111">Mega Refineries</text>
+<rect x="241.0" y="2326" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="2.2"/>
+<text x="325.0" y="2353.0" font-size="13.5" text-anchor="middle" fill="#111">Star Lifter</text>
+<rect x="811.0" y="2326" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="2.2"/>
+<text x="895.0" y="2353.0" font-size="13.5" text-anchor="middle" fill="#111">Kugelblitz</text>
+<rect x="621.0" y="2392" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="2.2"/>
+<text x="705.0" y="2419.0" font-size="13.5" text-anchor="middle" fill="#111">Hadronite</text>
+<rect x="431.0" y="2392" width="168" height="44" rx="6" fill="#fff" stroke="#e07a7a" stroke-width="4"/>
+<text x="515.0" y="2411.5" font-size="13.5" text-anchor="middle" fill="#111">Wetware &amp; Bioware</text>
+<text x="515.0" y="2426.5" font-size="13.5" text-anchor="middle" fill="#111">Circuits</text>
+<rect x="431.0" y="2512" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="4"/>
+<text x="515.0" y="2539.0" font-size="13.5" text-anchor="middle" fill="#111">UEV–UXV Machines</text>
+<rect x="241.0" y="2578" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="2.2"/>
+<text x="325.0" y="2605.0" font-size="13.5" text-anchor="middle" fill="#111">Stellar Harvester</text>
+<rect x="621.0" y="2578" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="2.2"/>
+<text x="705.0" y="2605.0" font-size="13.5" text-anchor="middle" fill="#111">Isotope Separation</text>
+<rect x="621.0" y="2644" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="2.2"/>
+<text x="705.0" y="2671.0" font-size="13.5" text-anchor="middle" fill="#111">Neutron Star Alloys</text>
+<rect x="241.0" y="2644" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="2.2"/>
+<text x="325.0" y="2671.0" font-size="13.5" text-anchor="middle" fill="#111">Stellar Hoop</text>
+<rect x="51.0" y="2644" width="168" height="44" rx="6" fill="#fff" stroke="#5aa9e6" stroke-width="2.2"/>
+<text x="135.0" y="2671.0" font-size="13.5" text-anchor="middle" fill="#111">Suprashell</text>
+<rect x="431.0" y="2764" width="168" height="44" rx="6" fill="#fff" stroke="#3ccf7a" stroke-width="4"/>
+<text x="515.0" y="2791.0" font-size="13.5" text-anchor="middle" fill="#111">OpV–MAX Machines</text>
+<rect x="241.0" y="2830" width="168" height="44" rx="6" fill="#fff" stroke="#3ccf7a" stroke-width="2.2"/>
+<text x="325.0" y="2857.0" font-size="13.5" text-anchor="middle" fill="#111">Matrioshka Brain</text>
+<rect x="621.0" y="2830" width="168" height="44" rx="6" fill="#fff" stroke="#3ccf7a" stroke-width="2.2"/>
+<text x="705.0" y="2857.0" font-size="13.5" text-anchor="middle" fill="#111">Quasar (QSO)</text>
+<rect x="621.0" y="2896" width="168" height="44" rx="6" fill="#fff" stroke="#3ccf7a" stroke-width="2.2"/>
+<text x="705.0" y="2923.0" font-size="13.5" text-anchor="middle" fill="#111">Omega Condensate</text>
+<rect x="241.0" y="3016" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="2.2"/>
+<text x="325.0" y="3043.0" font-size="13.5" text-anchor="middle" fill="#111">Ψ Era (thought cycles)</text>
+<rect x="431.0" y="3016" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="4"/>
+<text x="515.0" y="3035.5" font-size="13.5" text-anchor="middle" fill="#111">Stellar Era (Stellar</text>
+<text x="515.0" y="3050.5" font-size="13.5" text-anchor="middle" fill="#111">Engine)</text>
+<rect x="431.0" y="3082" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="4"/>
+<text x="515.0" y="3101.5" font-size="13.5" text-anchor="middle" fill="#111">Dimensional Era</text>
+<text x="515.0" y="3116.5" font-size="13.5" text-anchor="middle" fill="#111">(Ringworld)</text>
+<rect x="431.0" y="3148" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="4"/>
+<text x="515.0" y="3167.5" font-size="13.5" text-anchor="middle" fill="#111">Causal Era (Birch</text>
+<text x="515.0" y="3182.5" font-size="13.5" text-anchor="middle" fill="#111">World)</text>
+<rect x="431.0" y="3214" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="4"/>
+<text x="515.0" y="3233.5" font-size="13.5" text-anchor="middle" fill="#111">Final Era</text>
+<text x="515.0" y="3248.5" font-size="13.5" text-anchor="middle" fill="#111">(Hyperquasar)</text>
+<rect x="431.0" y="3280" width="168" height="44" rx="6" fill="#fff" stroke="#d94fd9" stroke-width="4"/>
+<text x="515.0" y="3307.0" font-size="13.5" text-anchor="middle" fill="#111">Type Ω</text>
+</svg>
