@@ -14,6 +14,7 @@ The tree is written in [`techtree/techtree.yaml`](techtree/techtree.yaml) and dr
 
 | Folder | Topic |
 | --- | --- |
+| [`mechanics/`](mechanics/) | Mechanics we plan to build, Steam → HV first |
 | [`chemistry/`](chemistry/) | Chemical lines, catalysts and closed loops |
 | [`ores/`](ores/) | Ore generation and processing |
 | [`megastructures/`](megastructures/) | Megastructures and the eras beyond MAX |
