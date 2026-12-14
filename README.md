@@ -1,5 +1,7 @@
 # Type Omega Ideas
 
+**English** · [Português](README.pt-BR.md) · [中文](README.zh-CN.md)
+
 Ideas and information about [Type Omega](https://github.com/Type-Omega/TypeOmega), the GregTech modpack about factories at Kardashev scale, kept in one place. Inspired by [Supersymmetry-Ideas](https://github.com/SymmetricDevs/Supersymmetry-Ideas).
 
 **Ideas here are not decisions.** Anything in this repository may change or be dropped. Approved decisions are recorded only in the [developer docs](https://type-omega.github.io/TypeOmega-Dev-Doc/governance/decisions/).
