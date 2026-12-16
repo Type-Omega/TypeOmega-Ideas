@@ -19,6 +19,7 @@ playtesting. The current scope is **Steam → HV**; the second list is long-term
 | **Bees in HV** | Productive Bees inside an Industrial Apiary; combs are processed only in GregTech machines, yields below same-tier mining. | A side line that feeds the main factory without replacing it. |
 | **Quest rewards** | Pick 1 of 3 rewards and earn era coins for same-tier convenience items, never tier skips. | Choices without breaking progression. |
 | **Kardashev Meter** | Shows the team's sustained EU/t on the Kardashev scale. | One number that says how big your factory really is. |
+| **High-Risk Thermodynamics & Nuclear Loops** | Optional `HyperPressureReactor` (Steam → Dense Supercritical Steam), EV–IV **Cryo-Fissile Reactor**, **Evolving Tokamak** (HV → IV+), and engineering formulas for GTNA multiblocks. | High-dopamine risk/reward and real math levers; see [high-risk-thermodynamics-and-formulas.md](high-risk-thermodynamics-and-formulas.md) ([PT-BR](high-risk-thermodynamics-and-formulas.pt-BR.md) · [中文](high-risk-thermodynamics-and-formulas.zh-CN.md)). |
 
 ## After HV (direction)
 
